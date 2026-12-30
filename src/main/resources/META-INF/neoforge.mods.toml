@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="LGPL-2.1-only"
+
+[[mods]]
+modId="ir_coupling_fix"
+version="${version}"
+displayName="IR Coupling Fix"
+authors="zetayuzu"
+description="Prevents Immersive Railroading trains from uncoupling when their cars load at different times."
+
+[[mixins]]
+config="ir_coupling_fix.mixins.json"
+
+[[dependencies.ir_coupling_fix]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+
+[[dependencies.ir_coupling_fix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.216,21.2)"
+
+[[dependencies.ir_coupling_fix]]
+modId="immersiverailroading"
+type="required"
+versionRange="[1.11.0]"
