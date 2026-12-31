@@ -6,12 +6,17 @@ In [Immersive Railroading](https://modrinth.com/mod/immersive-railroading) 1.11.
 
 ## Installation
 
-Use Minecraft 1.21.1 with NeoForge 21.1.216 or later in the 21.1 series. You’ll need IR 1.11.0 ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading/files/8329738) or [Modrinth](https://modrinth.com/mod/immersive-railroading/version/U9knVEVP)), Track API and Universal Mod Core. Some development builds of IR use the same version number.
+Choose the patch and Immersive Railroading (IR) 1.11.0 release for your setup.
 
-[Download the patch JAR](https://github.com/zetayuzu/ir-coupling-fix/releases/latest), then close the game or stop the server before installing it.
+| Minecraft | Loader | IR Coupling Fix | IR 1.11.0 |
+| --- | --- | --- | --- |
+| 1.21.1 | NeoForge 21.1.216 or later in the 21.1 series | [NeoForge JAR](https://github.com/zetayuzu/ir-coupling-fix/releases/download/v0.1.0/ir-coupling-fix-0.1.0%2Bmc1.21.1-neoforge.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading/files/8329738) · [Modrinth](https://modrinth.com/mod/immersive-railroading/version/U9knVEVP) |
+| 1.20.1 | Forge 47.4.x | [Forge JAR](https://github.com/zetayuzu/ir-coupling-fix/releases/download/v0.1.0%2Bmc1.20.1-forge/ir-coupling-fix-0.1.0%2Bmc1.20.1-forge.jar) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading/files/8329737) · [Modrinth](https://modrinth.com/mod/immersive-railroading/version/edpH1CFe) |
 
-- **Dedicated server** — Put the patch JAR in the server’s `mods/` folder. Players still need IR and its dependencies, but they can join without the patch.
-- **Singleplayer** — Put the patch JAR in your instance’s `mods/` folder.
+Install Track API and Universal Mod Core alongside IR. Use the linked IR release, as some development builds have the same version number.
+
+- **Dedicated server** — Stop the server and put the patch JAR in its `mods/` folder. Players still need IR and its dependencies, but they can join without the patch.
+- **Singleplayer** — Close the game and put the patch JAR in your instance’s `mods/` folder.
 
 There’s nothing to configure. Remove the patch before upgrading IR.
 
@@ -27,7 +32,9 @@ The test counted a coupling only if both vehicles listed each other as partners 
 
 To check the fix yourself, open a copy of an affected save with the train still coupled across a chunk boundary. Pull away and check that the rear cars follow. Then try uncoupling and reconnecting them.
 
-## Build
+## Build for NeoForge 1.21.1
+
+Check out the branch for your target version, [`1.21.1-neoforge`](https://github.com/zetayuzu/ir-coupling-fix/tree/1.21.1-neoforge) or [`1.20.1-forge`](https://github.com/zetayuzu/ir-coupling-fix/tree/1.20.1-forge).
 
 Use JDK 21 and run `./gradlew build` (`gradlew.bat build` on Windows). The JAR is written to `build/libs/`.
 
